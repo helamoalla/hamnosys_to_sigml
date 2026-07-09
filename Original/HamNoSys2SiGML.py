@@ -25,7 +25,7 @@ import xml.dom.minidom
 #	Ex:. python HamNoSyS2SiGML.py "hamnosyssymbol_GOOD hamnosyssymbol_MORNING" ("GOOD MORNING")
 #
 
-
+#python -m Original.HamNoSys2SiGML "" "accueillir" > accueillir.sigml
 #Reads command line input and decodes the hamnosys characters
 def readInput():
 	global data, glosses_sigml, hasGlosses	
@@ -92,7 +92,7 @@ def hamnosysList(codes):
 
 #Provides de association for hamnosys unicode to its sigml code
 def readCode(gloss, hamnosys):
-	conversionTXT = "conversionSpreadSheet.txt"		#txt file with association between sigml and hamnosys unicode codes
+	conversionTXT = "Original/conversionSpreadSheet.txt"		#txt file with association between sigml and hamnosys unicode codes
 	sigmlList = []
 
 	with open(conversionTXT, 'r') as f:
